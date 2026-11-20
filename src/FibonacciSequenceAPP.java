@@ -6,6 +6,10 @@ public class FibonacciSequenceAPP {
 
     public static void main(String[] args) {
 
+
+    }
+
+    public void fibonacciStart() {
         int numbers;
 
 
@@ -31,6 +35,5 @@ public class FibonacciSequenceAPP {
                 System.out.print(",");
             }
         }
-
     }
 }

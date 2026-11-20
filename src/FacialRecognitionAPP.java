@@ -18,8 +18,6 @@ public class FacialRecognitionAPP {
         //90
         //6 people, 15 ratios
         ratio = new double[6][15];
-
-
         //Getting the data from the file
         String fileName = "C:\\Users\\Tyler\\Desktop\\facialrecog.txt";
         File textFile = new File(fileName);
@@ -27,7 +25,7 @@ public class FacialRecognitionAPP {
 
 
 
-        for (int person = 0; person <5; person++) {
+        for (int person = 0; person < 5; person++) {
             if (fileScanner.hasNext()) {
                 names[person] = fileScanner.next();
                for (int m = 0; m < 6; m++) {
@@ -52,7 +50,6 @@ public class FacialRecognitionAPP {
         for (int person = 0; person <=5; person++) {
 
             ratio[person][0] = measure[person][0]/measure[person][1]; // A / B
-            System.out.println(ratio[person][0]);
             ratio[person][1] = measure[person][0]/measure[person][2]; //2
             ratio[person][2] = measure[person][0]/measure[person][3]; //3
             ratio[person][3] = measure[person][0]/measure[person][4]; //4

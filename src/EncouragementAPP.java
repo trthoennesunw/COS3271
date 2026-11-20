@@ -5,6 +5,10 @@ public class EncouragementAPP {
 
     static Scanner scanner = new Scanner(System.in);
     public static void main(String[] args) {
+
+    }
+
+    public void encouragementAPP() {
         int age;
         String response;
         System.out.println("How old are you?");
@@ -14,7 +18,7 @@ public class EncouragementAPP {
 
         if (age >= 18 && response.equalsIgnoreCase("good")) {
             System.out.println("Your an adult and I am glad your day is going good!");
-            
+
         } else if (age <= 18 && response.equalsIgnoreCase("good") ) {
             System.out.println("Your young, you will have more good days ahead of you.");
         } else if (age <= 18 && response.equalsIgnoreCase("bad")) {

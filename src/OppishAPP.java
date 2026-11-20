@@ -6,6 +6,11 @@ public class OppishAPP {
 
     public static void main(String[] args) {
 
+
+    }
+
+    public void oppishRun() {
+
         System.out.println("Type a sentence:");
         String s = scanner.nextLine();
 

@@ -3,6 +3,10 @@ import java.util.Scanner;
 public class CalculatorAPP {
     static Scanner userinput = new Scanner(System.in);
     public static void main(String[] args) {
+
+    }
+
+    public void calculateNumbers() {
         double x, y;
 
         System.out.println("Enter the first decimal: ---> (This will not be the base)");

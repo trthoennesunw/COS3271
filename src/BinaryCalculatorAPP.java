@@ -5,6 +5,11 @@ public class BinaryCalculatorAPP {
 
     public static void main(String[] args) {
 
+
+
+    }
+
+    public void binaryCalculator() {
         System.out.print ("Enter a Binary (x)-->");
         String strX =userinput.nextLine();
         System.out.print ("Enter a Binary (y)-->");
@@ -27,7 +32,5 @@ public class BinaryCalculatorAPP {
         } else {
             System.out.println("x / y = Undefined (Division by zero)");
         }
-
-
     }
 }

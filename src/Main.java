@@ -6,7 +6,9 @@ public class Main {
     static Scanner userinput = new Scanner(System.in);
     public static void main(String[] args) {
 
-        // PROJECT #1 - Week 2
+
+
+      /*  // PROJECT #1 - Week 2
         String firstName, middleName, lastName;
 
         System.out.println("What is your first name?");
@@ -16,13 +18,6 @@ public class Main {
         System.out.println("What is your last name?");
         lastName = userinput.next();
 
-        String wholeName = firstName + " " + middleName + " " + lastName;
-
-        char j = '⛏';
-
-        char g = '\uD83D';
-
-        System.out.println(g + "Hello, " + wholeName + ". You're doing better than you think you are. " + j);
 
         // PROJECT #2 - Week 2
         System.out.println("What is your first name?");
@@ -44,7 +39,7 @@ public class Main {
         System.out.format("Age\t: %d years\n", age);
         System.out.format("Average Sleep : %.1f hours\n", averageSleep);
         System.out.println("======================");
-        // PROJECT #3 - Week 2
+       // PROJECT #3 - Week 2
         String s;
         Random random = new Random();
         int randomNumber = random.nextInt(256);
@@ -60,6 +55,22 @@ public class Main {
         //ASCII character
         char asciiChar = (char) randomNumber;
         System.out.println("The random number in ASCII is: " + asciiChar);
+
+        */
+    }
+
+    public void displayAPP() {
+
+        String s, t;
+
+        s = "Is that, ";
+        t = "what you think?";
+
+        s = s.toUpperCase();
+        t = t.toLowerCase();
+        System.out.format(s);
+
+        System.out.format("%30s", "\t"+t+"\n".toLowerCase());
 
     }
 }
