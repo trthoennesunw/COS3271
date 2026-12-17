@@ -27,7 +27,7 @@ public class UltimateComputerTextProcessing {
             try {
                 choice = Integer.parseInt(scanner.nextLine().trim());
             } catch (NumberFormatException e) {
-                choice = 0;
+                choice = -1;
             }
 
             System.out.println();
@@ -187,6 +187,7 @@ public class UltimateComputerTextProcessing {
         x = scanner.nextDouble();
         System.out.println("Enter the last decimal: ---> (This will be the base)");
         y = scanner.nextDouble();
+        scanner.nextLine();
 
         System.out.format(x + "+" + y + " = " + "%.3f\n", x + y);
         System.out.format(x + "*" + y + " = " + "%.3f\n", x * y);
@@ -240,7 +241,7 @@ public class UltimateComputerTextProcessing {
             System.out.println("You rolled a " + diceOne + " and a " + diceTwo + ". The sum adds up to: " + sum +"\n");
 
             System.out.println("Do you want to continue playing? Type Stop if you want to end the game.");
-            end = scanner.next();
+            end = scanner.nextLine().trim();
 
         }
         //While loop ends
@@ -253,6 +254,7 @@ public class UltimateComputerTextProcessing {
 
         System.out.println("What number do you want to choose from 1 to 32: ");
         numbers = scanner.nextInt();
+        scanner.nextLine();
 
         int[] fibonacci = new int[numbers];
 
@@ -293,7 +295,7 @@ public class UltimateComputerTextProcessing {
             System.out.println("Invalid input. Enter a number from 0-20:");
             choice = scanner.nextInt();
         }
-
+        scanner.nextLine();
         System.out.println(computeDoubleFactorial(choice));
 
     }
